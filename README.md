@@ -3,7 +3,7 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/KevinPatel04/KevinPatel04/master/Hi.gif" width="30px">, I am Sandaru Malith </h1>
 <p align="center"><picture align="center"><img align="center" src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture></p>
 
-<p align="center" width="150px"> I am an undergraduate student passionate about software development and full-stack engineering. <br>Currently exploring technologies like MERN stack, Spring Boot, and cloud deployment to build real-world solutions.</p>
+<p align="center" width="150px"> 七転び八起き <br>I am an undergraduate student passionate about software development and full-stack engineering. <br>Currently exploring technologies like MERN stack, Spring Boot, and cloud deployment to build real-world solutions.</p>
 
 <p align="center"><b>Visitor's Count</b></p>
 <p align="center">
